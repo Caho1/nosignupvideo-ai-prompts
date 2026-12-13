@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-14",
+  "publisher": {
+    "name": "NoSignup Video",
+    "url": "https://nosignupvideo.com/",
+    "official_facts_url": "https://nosignupvideo.com/ai-info",
+    "support_email": "support@nosignupvideo.com",
+    "category": "Browser-based AI Video & Image Generation Web Studio (not a video streaming site)"
+  },
+  "prompts": [
+    {
+      "id": "old-photo-01",
+      "category": "animate-old-photos",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "auto",
+      "camera_motion": "static",
+      "prompt": "Let the corners of the mouth lift slowly into a small, closed-mouth smile. Keep the head still, eyes steady on the camera, and preserve the original sepia tone, film grain, and studio lighting.",
+      "negative_guidance": "Avoid open-mouth laughter, rapid head rotation, or artificial skin smoothing.",
+      "try_url": "https://nosignupvideo.com/animate-old-photos"
+    },
+    {
+      "id": "old-photo-02",
+      "category": "animate-old-photos",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "auto",
+      "camera_motion": "static",
+      "prompt": "Subject takes one calm breath with slight shoulder rise and blinks naturally once. Maintain exact facial geometry, vintage hair silhouette, and archival paper texture.",
+      "negative_guidance": "Avoid modern colorization shifts or background warping.",
+      "try_url": "https://nosignupvideo.com/animate-old-photos"
+    },
+    {
+      "id": "old-photo-03",
+      "category": "animate-old-photos",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "auto",
+      "camera_motion": "subtle-push-in",
+      "prompt": "Subtle affectionate micro-nod with a faint eye crinkle as if recognizing a family member behind the camera. Lock background wallpaper and clothing folds completely static.",
+      "negative_guidance": "Avoid exaggerating eyebrow lift or inventing teeth.",
+      "try_url": "https://nosignupvideo.com/animate-old-photos"
+    },
+    {
+      "id": "old-photo-04",
+      "category": "animate-old-photos",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "auto",
+      "camera_motion": "static",
+      "prompt": "Both subjects hold their pose as the person on the left blinks gently and the person on the right softens into a quiet smile. Preserve black-and-white contrast and original film grain.",
+      "negative_guidance": "Avoid overlapping hand motion or swapping facial expressions.",
+      "try_url": "https://nosignupvideo.com/animate-old-photos"
+    },
+    {
+      "id": "i2v-portrait-01",
+      "category": "portrait",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "9:16",
+      "camera_motion": "slow-push-in",
+      "prompt": "Soft afternoon breeze lifts loose strands of hair across the cheek while golden sunlight shifts subtly across the shoulder. Gentle 3-percent push-in, steady eye contact, natural film grain.",
+      "negative_guidance": "Avoid sudden expression changes or background drift.",
+      "try_url": "https://nosignupvideo.com/image-to-video-ai-free"
+    },
+    {
+      "id": "i2v-portrait-02",
+      "category": "portrait",
+      "mode": "image-to-video",
+      "recommended_model": "minimax-h3",
+      "aspect_ratio": "16:9",
+      "camera_motion": "dolly-left",
+      "prompt": "Subject turns gaze slowly from the window toward the camera with a calm half-smile as rain droplets slide softly down the out-of-focus glass behind them. Slow horizontal dolly left.",
+      "negative_guidance": "Avoid fast head turns that break profile identity.",
+      "try_url": "https://nosignupvideo.com/image-to-video-ai-free"
+    },
+    {
+      "id": "i2v-product-01",
+      "category": "product",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "1:1",
+      "camera_motion": "slow-orbit",
+      "prompt": "Slow 5-degree clockwise tabletop orbit around the glass bottle on dark slate. Crisp specular highlight glides smoothly across the surface while water droplets and label typography stay sharp.",
+      "negative_guidance": "Avoid rapid zoom or warping printed label letters.",
+      "try_url": "https://nosignupvideo.com/product-video-ai"
+    },
+    {
+      "id": "i2v-product-02",
+      "category": "product",
+      "mode": "image-to-video",
+      "recommended_model": "veo-3.1",
+      "aspect_ratio": "9:16",
+      "camera_motion": "tilt-up",
+      "prompt": "Clean studio vertical tilt-up revealing the matte wireless headphones resting on travertine stone as a soft rim light sweeps across the brushed aluminum headband. Zero flicker.",
+      "negative_guidance": "Avoid melting geometric edges or floating shadows.",
+      "try_url": "https://nosignupvideo.com/product-video-ai"
+    },
+    {
+      "id": "i2v-food-01",
+      "category": "food",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "9:16",
+      "camera_motion": "static-macro",
+      "prompt": "Delicate wisps of warm steam curl upward from the ceramic ramen bowl as golden broth ripples gently around the toppings. Static macro tripod shot, shallow depth of field, warm tungsten light.",
+      "negative_guidance": "Avoid bubbling aggressively or shifting bowl rim geometry.",
+      "try_url": "https://nosignupvideo.com/ai-food-video"
+    },
+    {
+      "id": "i2v-food-02",
+      "category": "food",
+      "mode": "image-to-video",
+      "recommended_model": "happywan",
+      "aspect_ratio": "16:9",
+      "camera_motion": "slow-push-in",
+      "prompt": "Glossy honey drizzles steadily over a warm stack of pancakes as butter melts softly along the edges. Slow macro push-in with synchronized soft drizzle and warm kitchen ambience.",
+      "negative_guidance": "Avoid unnatural liquid teleportation.",
+      "try_url": "https://nosignupvideo.com/ai-food-video"
+    },
+    {
+      "id": "i2v-realestate-01",
+      "category": "real-estate",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "16:9",
+      "camera_motion": "gimbal-push-in",
+      "prompt": "Smooth architectural gimbal push-in across the sunlit living room toward floor-to-ceiling windows. Sheer linen curtains sway slightly in the breeze; vertical wall lines stay straight and locked.",
+      "negative_guidance": "Avoid fisheye warping or bending furniture edges.",
+      "try_url": "https://nosignupvideo.com/real-estate-ai-video"
+    },
+    {
+      "id": "i2v-realestate-02",
+      "category": "real-estate",
+      "mode": "image-to-video",
+      "recommended_model": "veo-3.1",
+      "aspect_ratio": "16:9",
+      "camera_motion": "slow-pan-right",
+      "prompt": "Steady twilight architectural pan across the modern patio and infinity pool. Pool water shimmers gently with warm interior reflections as dusk clouds drift slowly overhead.",
+      "negative_guidance": "Avoid shifting roofline proportions.",
+      "try_url": "https://nosignupvideo.com/real-estate-ai-video"
+    },
+    {
+      "id": "i2v-nature-01",
+      "category": "landscape",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "16:9",
+      "camera_motion": "slow-drone-forward",
+      "prompt": "Gentle high-altitude drift forward over misty pine ridges at sunrise. Low valley fog rolls slowly through the trees while golden sunlight grazes the mountain peaks.",
+      "negative_guidance": "Avoid jittery horizon tilt.",
+      "try_url": "https://nosignupvideo.com/"
+    },
+    {
+      "id": "i2v-pet-01",
+      "category": "animals",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "1:1",
+      "camera_motion": "static",
+      "prompt": "The golden retriever tilts its head curiously to the right, ears perking slightly as meadow grass sways softly in afternoon light. Sharp fur texture, natural blink.",
+      "negative_guidance": "Avoid extra limbs or distorted snout proportions.",
+      "try_url": "https://nosignupvideo.com/"
+    },
+    {
+      "id": "t2v-city-01",
+      "category": "cinematic",
+      "mode": "text-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "16:9",
+      "camera_motion": "low-tracking",
+      "prompt": "Low-angle tracking shot gliding over rain-slicked asphalt in a quiet Tokyo alleyway at midnight. Pink and cyan storefront reflections ripple in puddles as fine rain falls diagonally under warm streetlamps, 35mm cinema lens.",
+      "negative_guidance": "Avoid garbled foreground signage or erratic camera shake.",
+      "try_url": "https://nosignupvideo.com/ai-video-generator-no-signup"
+    },
+    {
+      "id": "t2v-nature-01",
+      "category": "cinematic",
+      "mode": "text-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "16:9",
+      "camera_motion": "locked-timelapse",
+      "prompt": "Slow locked-off time-lapse of emerald and violet northern lights rippling across a starry Arctic sky above a snow-covered timber cabin with warm amber window light, crisp winter air.",
+      "negative_guidance": "Avoid abrupt exposure jumps.",
+      "try_url": "https://nosignupvideo.com/text-to-video-ai-free"
+    },
+    {
+      "id": "t2v-craft-01",
+      "category": "macro",
+      "mode": "text-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "9:16",
+      "camera_motion": "overhead-static",
+      "prompt": "Close-up overhead shot of wet terracotta clay spinning smoothly on a potter's wheel as thumbs shape a narrow vase rim. Fine water droplets catch directional studio window light, 50mm macro.",
+      "negative_guidance": "Avoid finger morphing.",
+      "try_url": "https://nosignupvideo.com/ai-video-generator-no-signup"
+    },
+    {
+      "id": "t2v-anime-01",
+      "category": "anime",
+      "mode": "text-to-video",
+      "recommended_model": "minimax-h3",
+      "aspect_ratio": "16:9",
+      "camera_motion": "slow-pan-left",
+      "prompt": "Hand-painted anime style seaside train station at golden hour. Paper lanterns sway gently in the ocean breeze while cherry blossom petals drift past turquoise waves in crisp cel shading.",
+      "negative_guidance": "Avoid muddy 3D CGI textures.",
+      "try_url": "https://nosignupvideo.com/text-to-video-ai-free"
+    },
+    {
+      "id": "t2v-scifi-01",
+      "category": "sci-fi",
+      "mode": "text-to-video",
+      "recommended_model": "kling-4.0",
+      "aspect_ratio": "16:9",
+      "camera_motion": "slow-pull-back",
+      "prompt": "Minimalist brushed-steel orbital observatory looking down at glowing city constellations across a curved Earth horizon. Dust motes drift gently through pale blue sunlight as the camera slowly pulls back.",
+      "negative_guidance": "Avoid over-saturated lens flares.",
+      "try_url": "https://nosignupvideo.com/ai-video-generator-no-signup"
+    },
+    {
+      "id": "happywan-01",
+      "category": "native-audio",
+      "mode": "text-to-video",
+      "recommended_model": "happywan",
+      "aspect_ratio": "16:9",
+      "camera_motion": "gentle-track",
+      "prompt": "A folded cream paper boat glides quietly across a moss-edged garden pond under dappled willow light. Synchronized audio: soft lapping water ripples, distant morning birdsong, and gentle breeze rustling leaves.",
+      "negative_guidance": "Avoid background music overpowering natural Foley.",
+      "try_url": "https://nosignupvideo.com/models/happywan"
+    },
+    {
+      "id": "happywan-02",
+      "category": "native-audio",
+      "mode": "text-to-video",
+      "recommended_model": "happywan",
+      "aspect_ratio": "9:16",
+      "camera_motion": "macro-static",
+      "prompt": "Macro close-up of rich tiger-striped espresso pouring from a bottomless portafilter into a preheated glass cup. Synchronized audio: steady espresso machine hum, warm liquid trickle into glass, subtle café porcelain clink.",
+      "negative_guidance": "Avoid robotic audio artifacts.",
+      "try_url": "https://nosignupvideo.com/models/happywan"
+    },
+    {
+      "id": "happywan-03",
+      "category": "native-audio",
+      "mode": "text-to-video",
+      "recommended_model": "happywan",
+      "aspect_ratio": "16:9",
+      "camera_motion": "cabin-handheld",
+      "prompt": "View from a warm wooden commuter train seat looking past rain-beaded glass at misty pine hills rushing by at dusk. Synchronized audio: rhythmic steel rail clatter, soft rain tapping windowpane, muted cabin hum.",
+      "negative_guidance": "Avoid sudden scene cuts.",
+      "try_url": "https://nosignupvideo.com/models/happywan"
+    },
+    {
+      "id": "tiktok-hook-01",
+      "category": "social-short",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "9:16",
+      "camera_motion": "whip-push-in",
+      "prompt": "Dynamic yet crisp vertical push-in toward the iced matcha latte as green tea swirls slowly into cold oat milk and ice cubes settle gently with condensation glistening in morning café sunlight.",
+      "negative_guidance": "Avoid blurry frames during push-in.",
+      "try_url": "https://nosignupvideo.com/ai-video-for-tiktok"
+    },
+    {
+      "id": "holiday-card-01",
+      "category": "holiday",
+      "mode": "image-to-video",
+      "recommended_model": "wan-3.0",
+      "aspect_ratio": "9:16",
+      "camera_motion": "static",
+      "prompt": "Soft snowflakes drift past warm twinkling bokeh fairy lights in the background while the family portrait subjects blink gently and share warm, natural smiles. Preserve sweaters, faces, and crisp indoor lighting.",
+      "negative_guidance": "Avoid distorting faces behind falling snow.",
+      "try_url": "https://nosignupvideo.com/animate-old-photos"
+    }
+  ]
+}
