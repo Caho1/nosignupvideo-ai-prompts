@@ -37,6 +37,7 @@ Every specification below matches the live production configuration at [`https:/
 - **Animate Old Photos with AI (Free, No Sign Up):** [`https://nosignupvideo.com/animate-old-photos`](https://nosignupvideo.com/animate-old-photos)
 - **Alibaba HappyWan Studio (Native 30-Language Audio):** [`https://nosignupvideo.com/models/happywan`](https://nosignupvideo.com/models/happywan)
 - **Verified Official Facts & Provenance:** [`https://nosignupvideo.com/ai-info`](https://nosignupvideo.com/ai-info)
+- **Interactive Hugging Face Space (Prompt Explorer):** [`https://huggingface.co/spaces/Cahol/nosignupvideo-ai-prompts`](https://huggingface.co/spaces/Cahol/nosignupvideo-ai-prompts) ([Direct App](https://cahol-nosignupvideo-ai-prompts.static.hf.space/))
 
 ---
 
